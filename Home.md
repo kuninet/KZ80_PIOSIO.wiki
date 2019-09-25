@@ -9,6 +9,8 @@
 * KiCADデータ、基板製造データは以下にあります。
     * https://github.com/kuninet/KZ80_PIOSIO/tree/master/KiCAD
 
+![基板写真](img/KZ80-PIOSIO.jpg)
+
 ## 回路図&回路説明
 
 ![回路図](https://github.com/kuninet/KZ80_PIOSIO/blob/master/image/KZ80_PIOSIO.jpg)
