@@ -50,7 +50,7 @@
 
 ## 部品組付け等にあたっての注意
 
-* ....検討中
+* 
 
 ## ジャンパ設定(短絡)方法
 
@@ -68,9 +68,19 @@
 |$40|5-6|
 |$60|7-8|
 
+* シリアルクロックの選択はJP2です。
+
+|選択|JP2|
+|:--|:--|
+|CTC|CTCチャンネル0+2を通したクロック|
+|4060|水晶振動子+74HC4060|
+
 ## ソフトウェア
 
-* xxxxxxxxxxx
+* I2C通信のサンプルが リポジトリの"exsample"ディレクトリにあります。
+  * https://github.com/kuninet/KZ80_PIOSIO/tree/master/exsample
 
 ## 参考URL
-* xxxx
+* KUNI-NET BLOG
+  * KZ80-ZilogIOでGrant’s CP/M(2) ROM準備とCP/M起動
+    * https://kuninet.org/2020/07/26/kz80-zilogio%e3%81%a7grants-cp-m2-rom%e6%ba%96%e5%82%99%e3%81%a8cp-m%e8%b5%b7%e5%8b%95/#toc15
